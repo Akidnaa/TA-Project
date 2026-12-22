@@ -1,0 +1,1154 @@
+{
+  "soalBank": [
+    {
+      "id": 1,
+      "title": "Diagram Buah-buahan",
+      "emoji": "🍎",
+      "pertanyaan": "Berdasarkan diagram, berapa jumlah buah APEL?",
+      "hint": "Lihat tinggi diagram untuk buah apel!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍎 Apel", "value": 5, "color": "#EF4444" },
+        { "name": "🍌 Pisang", "value": 3, "color": "#F59E0B" },
+        { "name": "🍊 Jeruk", "value": 4, "color": "#F97316" },
+        { "name": "🍓 Stroberi", "value": 2, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan jumlah buah di keranjang:",
+      "pilihan": [
+        { "id": "A", "text": "3 buah", "benar": false },
+        { "id": "B", "text": "4 buah", "benar": false },
+        { "id": "C", "text": "5 buah", "benar": true },
+        { "id": "D", "text": "6 buah", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 2,
+      "title": "Diagram Bentuk Geometri",
+      "emoji": "🔺",
+      "pertanyaan": "Berdasarkan diagram, bentuk mana yang PALING SEDIKIT?",
+      "hint": "Cari diagram dengan tinggi terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🔺 Segitiga", "value": 6, "color": "#10B981" },
+        { "name": "🟦 Kotak", "value": 8, "color": "#3B82F6" },
+        { "name": "⭕ Lingkaran", "value": 3, "color": "#8B5CF6" },
+        { "name": "⭐ Bintang", "value": 5, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan jumlah bentuk di kotak:",
+      "pilihan": [
+        { "id": "A", "text": "Segitiga", "benar": false },
+        { "id": "B", "text": "Kotak", "benar": false },
+        { "id": "C", "text": "Lingkaran", "benar": true },
+        { "id": "D", "text": "Bintang", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 3,
+      "title": "Diagram Hewan Peliharaan",
+      "emoji": "🐶",
+      "pertanyaan": "Berapa total jumlah hewan peliharaan?",
+      "hint": "Jumlahkan semua diagram!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🐶 Anjing", "value": 4, "color": "#8B5CF6" },
+        { "name": "🐱 Kucing", "value": 5, "color": "#EC4899" },
+        { "name": "🐰 Kelinci", "value": 2, "color": "#F97316" },
+        { "name": "🐦 Burung", "value": 3, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan hewan peliharaan di kelas:",
+      "pilihan": [
+        { "id": "A", "text": "12 hewan", "benar": false },
+        { "id": "B", "text": "14 hewan", "benar": true },
+        { "id": "C", "text": "16 hewan", "benar": false },
+        { "id": "D", "text": "18 hewan", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 4,
+      "title": "Diagram Warna Balon",
+      "emoji": "🎈",
+      "pertanyaan": "Berapa selisih balon merah dan biru?",
+      "hint": "Kurangi jumlah biru dari merah!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🔴 Merah", "value": 7, "color": "#EF4444" },
+        { "name": "🔵 Biru", "value": 4, "color": "#3B82F6" },
+        { "name": "🟢 Hijau", "value": 5, "color": "#10B981" },
+        { "name": "🟡 Kuning", "value": 6, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan warna balon di pesta:",
+      "pilihan": [
+        { "id": "A", "text": "2 balon", "benar": false },
+        { "id": "B", "text": "3 balon", "benar": true },
+        { "id": "C", "text": "4 balon", "benar": false },
+        { "id": "D", "text": "5 balon", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 5,
+      "title": "Diagram Alat Tulis",
+      "emoji": "✏️",
+      "pertanyaan": "Alat tulis mana yang jumlahnya SAMA?",
+      "hint": "Cari diagram dengan tinggi sama!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "✏️ Pensil", "value": 6, "color": "#8B5CF6" },
+        { "name": "🖍️ Krayon", "value": 4, "color": "#EC4899" },
+        { "name": "📏 Penggaris", "value": 4, "color": "#06B6D4" },
+        { "name": "✂️ Gunting", "value": 2, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan alat tulis di meja:",
+      "pilihan": [
+        { "id": "A", "text": "Pensil dan Penggaris", "benar": false },
+        { "id": "B", "text": "Krayon dan Gunting", "benar": false },
+        { "id": "C", "text": "Krayon dan Penggaris", "benar": true },
+        { "id": "D", "text": "Pensil dan Krayon", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 6,
+      "title": "Diagram Kendaraan",
+      "emoji": "🚗",
+      "pertanyaan": "Berapa jumlah kendaraan roda empat?",
+      "hint": "Hitung mobil dan truk saja!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🚗 Mobil", "value": 5, "color": "#3B82F6" },
+        { "name": "🚲 Sepeda", "value": 8, "color": "#10B981" },
+        { "name": "🛵 Motor", "value": 6, "color": "#F59E0B" },
+        { "name": "🚚 Truk", "value": 3, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan kendaraan di parkiran:",
+      "pilihan": [
+        { "id": "A", "text": "5 kendaraan", "benar": false },
+        { "id": "B", "text": "8 kendaraan", "benar": true },
+        { "id": "C", "text": "10 kendaraan", "benar": false },
+        { "id": "D", "text": "12 kendaraan", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 7,
+      "title": "Diagram Makanan",
+      "emoji": "🍕",
+      "pertanyaan": "Makanan apa yang PALING BANYAK?",
+      "hint": "Cari diagram dengan tinggi tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍕 Pizza", "value": 9, "color": "#F97316" },
+        { "name": "🍔 Burger", "value": 7, "color": "#92400E" },
+        { "name": "🍟 Kentang", "value": 5, "color": "#F59E0B" },
+        { "name": "🍦 Es Krim", "value": 8, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan makanan favorit siswa:",
+      "pilihan": [
+        { "id": "A", "text": "Pizza", "benar": true },
+        { "id": "B", "text": "Burger", "benar": false },
+        { "id": "C", "text": "Kentang", "benar": false },
+        { "id": "D", "text": "Es Krim", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 8,
+      "title": "Diagram Benda Sekolah",
+      "emoji": "🎒",
+      "pertanyaan": "Berapa jumlah benda yang kurang dari 6?",
+      "hint": "Hitung benda dengan diagram di bawah 6!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "📚 Buku", "value": 8, "color": "#8B5CF6" },
+        { "name": "✏️ Pensil", "value": 5, "color": "#6B7280" },
+        { "name": "📏 Penggaris", "value": 3, "color": "#06B6D4" },
+        { "name": "🎨 Krayon", "value": 4, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan benda di tas sekolah:",
+      "pilihan": [
+        { "id": "A", "text": "1 benda", "benar": false },
+        { "id": "B", "text": "2 benda", "benar": false },
+        { "id": "C", "text": "3 benda", "benar": true },
+        { "id": "D", "text": "4 benda", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 9,
+      "title": "Diagram Olahraga",
+      "emoji": "⚽",
+      "pertanyaan": "Berapa jumlah siswa yang suka bola basket?",
+      "hint": "Lihat diagram untuk bola basket!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "⚽ Sepak Bola", "value": 10, "color": "#10B981" },
+        { "name": "🏀 Basket", "value": 6, "color": "#EF4444" },
+        { "name": "🏸 Badminton", "value": 8, "color": "#3B82F6" },
+        { "name": "🏊 Renang", "value": 7, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan olahraga favorit siswa:",
+      "pilihan": [
+        { "id": "A", "text": "6 siswa", "benar": true },
+        { "id": "B", "text": "7 siswa", "benar": false },
+        { "id": "C", "text": "8 siswa", "benar": false },
+        { "id": "D", "text": "10 siswa", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 10,
+      "title": "Diagram Musim",
+      "emoji": "🌞",
+      "pertanyaan": "Musim apa yang dipilih 4 siswa?",
+      "hint": "Cari diagram dengan tinggi 4!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🌞 Panas", "value": 7, "color": "#F59E0B" },
+        { "name": "☔ Hujan", "value": 4, "color": "#3B82F6" },
+        { "name": "🍂 Gugur", "value": 5, "color": "#92400E" },
+        { "name": "❄️ Dingin", "value": 6, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan musim favorit siswa:",
+      "pilihan": [
+        { "id": "A", "text": "Panas", "benar": false },
+        { "id": "B", "text": "Hujan", "benar": true },
+        { "id": "C", "text": "Gugur", "benar": false },
+        { "id": "D", "text": "Dingin", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 11,
+      "title": "Diagram Sayuran",
+      "emoji": "🥕",
+      "pertanyaan": "Sayuran apa yang paling sedikit?",
+      "hint": "Cari batang yang paling pendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🥕 Wortel", "value": 8, "color": "#F97316" },
+        { "name": "🥦 Brokoli", "value": 4, "color": "#10B981" },
+        { "name": "🍅 Tomat", "value": 6, "color": "#EF4444" },
+        { "name": "🥒 Timun", "value": 5, "color": "#84CC16" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan jumlah sayuran di kulkas:",
+      "pilihan": [
+        { "id": "A", "text": "Wortel", "benar": false },
+        { "id": "B", "text": "Brokoli", "benar": true },
+        { "id": "C", "text": "Tomat", "benar": false },
+        { "id": "D", "text": "Timun", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 12,
+      "title": "Diagram Minuman",
+      "emoji": "🥤",
+      "pertanyaan": "Berapa jumlah minuman teh?",
+      "hint": "Lihat tinggi diagram untuk teh!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "☕ Kopi", "value": 7, "color": "#78350F" },
+        { "name": "🍵 Teh", "value": 9, "color": "#059669" },
+        { "name": "🥛 Susu", "value": 5, "color": "#D1D5DB" },
+        { "name": "🧃 Jus", "value": 6, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan minuman favorit:",
+      "pilihan": [
+        { "id": "A", "text": "7 gelas", "benar": false },
+        { "id": "B", "text": "8 gelas", "benar": false },
+        { "id": "C", "text": "9 gelas", "benar": true },
+        { "id": "D", "text": "10 gelas", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 13,
+      "title": "Diagram Bunga",
+      "emoji": "🌻",
+      "pertanyaan": "Selisih bunga mawar dan tulip?",
+      "hint": "Kurangi nilai tertinggi dengan terendah!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🌻 Matahari", "value": 10, "color": "#F59E0B" },
+        { "name": "🌹 Mawar", "value": 7, "color": "#EF4444" },
+        { "name": "🌷 Tulip", "value": 4, "color": "#EC4899" },
+        { "name": "🌸 Sakura", "value": 6, "color": "#FBCFE8" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan jumlah bunga di taman:",
+      "pilihan": [
+        { "id": "A", "text": "2 bunga", "benar": false },
+        { "id": "B", "text": "3 bunga", "benar": true },
+        { "id": "C", "text": "4 bunga", "benar": false },
+        { "id": "D", "text": "5 bunga", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 14,
+      "title": "Diagram Planet",
+      "emoji": "🪐",
+      "pertanyaan": "Planet mana yang memiliki nilai 8?",
+      "hint": "Cari batang dengan angka 8!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🪐 Jupiter", "value": 12, "color": "#D97706" },
+        { "name": "🔴 Mars", "value": 6, "color": "#EF4444" },
+        { "name": "🌍 Bumi", "value": 8, "color": "#3B82F6" },
+        { "name": "🟠 Venus", "value": 5, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan jarak planet dari matahari:",
+      "pilihan": [
+        { "id": "A", "text": "Jupiter", "benar": false },
+        { "id": "B", "text": "Mars", "benar": false },
+        { "id": "C", "text": "Bumi", "benar": true },
+        { "id": "D", "text": "Venus", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 15,
+      "title": "Diagram Alat Musik",
+      "emoji": "🎵",
+      "pertanyaan": "Alat musik apa yang jumlahnya 7?",
+      "hint": "Cari batang setinggi 7!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🎸 Gitar", "value": 9, "color": "#D97706" },
+        { "name": "🥁 Drum", "value": 5, "color": "#6B7280" },
+        { "name": "🎹 Piano", "value": 7, "color": "#3B82F6" },
+        { "name": "🎻 Biola", "value": 4, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan alat musik di toko:",
+      "pilihan": [
+        { "id": "A", "text": "Gitar", "benar": false },
+        { "id": "B", "text": "Drum", "benar": false },
+        { "id": "C", "text": "Piano", "benar": true },
+        { "id": "D", "text": "Biola", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 16,
+      "title": "Diagram Profesi",
+      "emoji": "👨‍⚕️",
+      "pertanyaan": "Berapa total semua profesi?",
+      "hint": "Jumlahkan semua angka!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "👨‍⚕️ Dokter", "value": 8, "color": "#3B82F6" },
+        { "name": "👩‍🏫 Guru", "value": 10, "color": "#EC4899" },
+        { "name": "👨‍🍳 Koki", "value": 6, "color": "#F59E0B" },
+        { "name": "👮 Polisi", "value": 7, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan cita-cita siswa:",
+      "pilihan": [
+        { "id": "A", "text": "29 siswa", "benar": false },
+        { "id": "B", "text": "30 siswa", "benar": false },
+        { "id": "C", "text": "31 siswa", "benar": true },
+        { "id": "D", "text": "32 siswa", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 17,
+      "title": "Diagram Warna Favorit",
+      "emoji": "🎨",
+      "pertanyaan": "Warna apakah yang paling disukai?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🔴 Merah", "value": 15, "color": "#EF4444" },
+        { "name": "🔵 Biru", "value": 12, "color": "#3B82F6" },
+        { "name": "🟢 Hijau", "value": 10, "color": "#10B981" },
+        { "name": "🟡 Kuning", "value": 8, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan warna favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Merah", "benar": true },
+        { "id": "B", "text": "Biru", "benar": false },
+        { "id": "C", "text": "Hijau", "benar": false },
+        { "id": "D", "text": "Kuning", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 18,
+      "title": "Diagram Hewan Laut",
+      "emoji": "🐟",
+      "pertanyaan": "Hewan laut apa yang paling sedikit?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🐟 Ikan", "value": 25, "color": "#3B82F6" },
+        { "name": "🐙 Gurita", "value": 8, "color": "#8B5CF6" },
+        { "name": "🐬 Lumba-lumba", "value": 12, "color": "#06B6D4" },
+        { "name": "🦀 Kepiting", "value": 6, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan hewan di laut:",
+      "pilihan": [
+        { "id": "A", "text": "Ikan", "benar": false },
+        { "id": "B", "text": "Gurita", "benar": false },
+        { "id": "C", "text": "Lumba-lumba", "benar": false },
+        { "id": "D", "text": "Kepiting", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 19,
+      "title": "Diagram Transportasi",
+      "emoji": "🚲",
+      "pertanyaan": "Berapa jumlah sepeda motor?",
+      "hint": "Lihat diagram untuk motor!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🚲 Sepeda", "value": 12, "color": "#10B981" },
+        { "name": "🏍️ Motor", "value": 18, "color": "#F59E0B" },
+        { "name": "🚗 Mobil", "value": 15, "color": "#3B82F6" },
+        { "name": "🚌 Bus", "value": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan kendaraan di jalan:",
+      "pilihan": [
+        { "id": "A", "text": "12 kendaraan", "benar": false },
+        { "id": "B", "text": "15 kendaraan", "benar": false },
+        { "id": "C", "text": "18 kendaraan", "benar": true },
+        { "id": "D", "text": "20 kendaraan", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 20,
+      "title": "Diagram Makanan Ringan",
+      "emoji": "🍪",
+      "pertanyaan": "Makanan ringan apa yang sama jumlahnya?",
+      "hint": "Cari nilai yang sama!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍪 Biskuit", "value": 10, "color": "#D97706" },
+        { "name": "🍫 Cokelat", "value": 8, "color": "#78350F" },
+        { "name": "🍬 Permen", "value": 8, "color": "#EC4899" },
+        { "name": "🍿 Popcorn", "value": 6, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan makanan ringan di toko:",
+      "pilihan": [
+        { "id": "A", "text": "Biskuit dan Cokelat", "benar": false },
+        { "id": "B", "text": "Cokelat dan Permen", "benar": true },
+        { "id": "C", "text": "Permen dan Popcorn", "benar": false },
+        { "id": "D", "text": "Biskuit dan Popcorn", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 21,
+      "title": "Diagram Burung",
+      "emoji": "🦅",
+      "pertanyaan": "Burung apa yang paling banyak?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🦅 Elang", "value": 6, "color": "#78350F" },
+        { "name": "🕊️ Merpati", "value": 12, "color": "#D1D5DB" },
+        { "name": "🐦 Gereja", "value": 9, "color": "#F59E0B" },
+        { "name": "🦜 Nuri", "value": 4, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan burung di taman:",
+      "pilihan": [
+        { "id": "A", "text": "Elang", "benar": false },
+        { "id": "B", "text": "Merpati", "benar": true },
+        { "id": "C", "text": "Gereja", "benar": false },
+        { "id": "D", "text": "Nuri", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 22,
+      "title": "Diagram Olahraga Air",
+      "emoji": "🏊",
+      "pertanyaan": "Berapa jumlah perenang?",
+      "hint": "Lihat diagram untuk renang!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🏊 Renang", "value": 14, "color": "#3B82F6" },
+        { "name": "🚣 Dayung", "value": 8, "color": "#10B981" },
+        { "name": "🏄 Surfing", "value": 10, "color": "#06B6D4" },
+        { "name": "🤿 Selam", "value": 6, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan olahraga air favorit:",
+      "pilihan": [
+        { "id": "A", "text": "6 orang", "benar": false },
+        { "id": "B", "text": "8 orang", "benar": false },
+        { "id": "C", "text": "10 orang", "benar": false },
+        { "id": "D", "text": "14 orang", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 23,
+      "title": "Diagram Peralatan Dapur",
+      "emoji": "🔪",
+      "pertanyaan": "Peralatan dapur mana yang jumlahnya 5?",
+      "hint": "Cari batang dengan nilai 5!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🔪 Pisau", "value": 8, "color": "#6B7280" },
+        { "name": "🍳 Wajan", "value": 5, "color": "#3B82F6" },
+        { "name": "🥄 Sendok", "value": 12, "color": "#D1D5DB" },
+        { "name": "🔌 Blender", "value": 3, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan peralatan dapur:",
+      "pilihan": [
+        { "id": "A", "text": "Pisau", "benar": false },
+        { "id": "B", "text": "Wajan", "benar": true },
+        { "id": "C", "text": "Sendok", "benar": false },
+        { "id": "D", "text": "Blender", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 24,
+      "title": "Diagram Buah Langka",
+      "emoji": "🥝",
+      "pertanyaan": "Buah apa yang jumlahnya 6?",
+      "hint": "Cari batang setinggi 6!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🥝 Kiwi", "value": 6, "color": "#84CC16" },
+        { "name": "🥑 Alpukat", "value": 9, "color": "#10B981" },
+        { "name": "🍍 Nanas", "value": 7, "color": "#F59E0B" },
+        { "name": "🥭 Mangga", "value": 8, "color": "#F97316" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan buah langka di toko:",
+      "pilihan": [
+        { "id": "A", "text": "Kiwi", "benar": true },
+        { "id": "B", "text": "Alpukat", "benar": false },
+        { "id": "C", "text": "Nanas", "benar": false },
+        { "id": "D", "text": "Mangga", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 25,
+      "title": "Diagram Serangga",
+      "emoji": "🐞",
+      "pertanyaan": "Serangga apa yang paling banyak?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🐞 Kepik", "value": 15, "color": "#EF4444" },
+        { "name": "🐜 Semut", "value": 25, "color": "#78350F" },
+        { "name": "🦋 Kupu", "value": 12, "color": "#EC4899" },
+        { "name": "🐝 Lebah", "value": 18, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan serangga di taman:",
+      "pilihan": [
+        { "id": "A", "text": "Kepik", "benar": false },
+        { "id": "B", "text": "Semut", "benar": true },
+        { "id": "C", "text": "Kupu", "benar": false },
+        { "id": "D", "text": "Lebah", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 26,
+      "title": "Diagram Permainan",
+      "emoji": "⚽",
+      "pertanyaan": "Berapa total semua permainan?",
+      "hint": "Jumlahkan semua nilai!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "⚽ Sepak Bola", "value": 20, "color": "#10B981" },
+        { "name": "🏀 Basket", "value": 15, "color": "#EF4444" },
+        { "name": "🏐 Voli", "value": 12, "color": "#F59E0B" },
+        { "name": "🏓 Tenis", "value": 8, "color": "#3B82F6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan permainan favorit:",
+      "pilihan": [
+        { "id": "A", "text": "55 anak", "benar": true },
+        { "id": "B", "text": "56 anak", "benar": false },
+        { "id": "C", "text": "57 anak", "benar": false },
+        { "id": "D", "text": "58 anak", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 27,
+      "title": "Diagram Mata Pelajaran",
+      "emoji": "📖",
+      "pertanyaan": "Mata pelajaran apa yang paling sedikit diminati?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "📖 Matematika", "value": 18, "color": "#3B82F6" },
+        { "name": "🔬 IPA", "value": 15, "color": "#10B981" },
+        { "name": "🗺️ IPS", "value": 12, "color": "#F59E0B" },
+        { "name": "💻 IT", "value": 20, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan mata pelajaran favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Matematika", "benar": false },
+        { "id": "B", "text": "IPA", "benar": false },
+        { "id": "C", "text": "IPS", "benar": true },
+        { "id": "D", "text": "IT", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 28,
+      "title": "Diagram Pakaian",
+      "emoji": "👕",
+      "pertanyaan": "Berapa selisih baju dan celana?",
+      "hint": "Kurangi jumlah baju dengan celana!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "👕 Baju", "value": 25, "color": "#EF4444" },
+        { "name": "👖 Celana", "value": 18, "color": "#3B82F6" },
+        { "name": "👗 Rok", "value": 12, "color": "#EC4899" },
+        { "name": "🧥 Jaket", "value": 8, "color": "#D97706" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan pakaian di lemari:",
+      "pilihan": [
+        { "id": "A", "text": "5 potong", "benar": false },
+        { "id": "B", "text": "6 potong", "benar": false },
+        { "id": "C", "text": "7 potong", "benar": true },
+        { "id": "D", "text": "8 potong", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 29,
+      "title": "Diagram Mainan",
+      "emoji": "🧸",
+      "pertanyaan": "Mainan apa yang paling banyak?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🧸 Boneka", "value": 22, "color": "#EC4899" },
+        { "name": "🚗 Mobil-mobilan", "value": 18, "color": "#EF4444" },
+        { "name": "🏀 Bola", "value": 15, "color": "#F59E0B" },
+        { "name": "🧩 Puzzle", "value": 12, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan mainan di toko:",
+      "pilihan": [
+        { "id": "A", "text": "Boneka", "benar": true },
+        { "id": "B", "text": "Mobil-mobilan", "benar": false },
+        { "id": "C", "text": "Bola", "benar": false },
+        { "id": "D", "text": "Puzzle", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 30,
+      "title": "Diagram Buah-buahan Tropis",
+      "emoji": "🥥",
+      "pertanyaan": "Buah apa yang jumlahnya 9?",
+      "hint": "Cari batang setinggi 9!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🥥 Kelapa", "value": 7, "color": "#78350F" },
+        { "name": "🍍 Nanas", "value": 9, "color": "#F59E0B" },
+        { "name": "🥭 Mangga", "value": 11, "color": "#F97316" },
+        { "name": "🍌 Pisang", "value": 13, "color": "#EAB308" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan buah tropis:",
+      "pilihan": [
+        { "id": "A", "text": "Kelapa", "benar": false },
+        { "id": "B", "text": "Nanas", "benar": true },
+        { "id": "C", "text": "Mangga", "benar": false },
+        { "id": "D", "text": "Pisang", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 31,
+      "title": "Diagram Alat Elektronik",
+      "emoji": "📱",
+      "pertanyaan": "Berapa jumlah televisi?",
+      "hint": "Lihat diagram untuk televisi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "📱 HP", "value": 25, "color": "#3B82F6" },
+        { "name": "💻 Laptop", "value": 18, "color": "#8B5CF6" },
+        { "name": "📺 TV", "value": 12, "color": "#EF4444" },
+        { "name": "🎧 Headset", "value": 20, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan alat elektronik di toko:",
+      "pilihan": [
+        { "id": "A", "text": "10 unit", "benar": false },
+        { "id": "B", "text": "11 unit", "benar": false },
+        { "id": "C", "text": "12 unit", "benar": true },
+        { "id": "D", "text": "13 unit", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 32,
+      "title": "Diagram Hewan Ternak",
+      "emoji": "🐄",
+      "pertanyaan": "Hewan ternak apa yang paling sedikit?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🐄 Sapi", "value": 15, "color": "#78350F" },
+        { "name": "🐑 Domba", "value": 20, "color": "#D1D5DB" },
+        { "name": "🐔 Ayam", "value": 35, "color": "#F59E0B" },
+        { "name": "🐐 Kambing", "value": 10, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan hewan ternak di peternakan:",
+      "pilihan": [
+        { "id": "A", "text": "Sapi", "benar": false },
+        { "id": "B", "text": "Domba", "benar": false },
+        { "id": "C", "text": "Ayam", "benar": false },
+        { "id": "D", "text": "Kambing", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 33,
+      "title": "Diagram Camilan",
+      "emoji": "🍩",
+      "pertanyaan": "Camilan apa yang sama jumlahnya?",
+      "hint": "Cari nilai yang sama!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍩 Donat", "value": 14, "color": "#EC4899" },
+        { "name": "🍪 Kue", "value": 12, "color": "#D97706" },
+        { "name": "🍰 Cake", "value": 14, "color": "#F97316" },
+        { "name": "🥧 Pai", "value": 10, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan camilan di toko kue:",
+      "pilihan": [
+        { "id": "A", "text": "Donat dan Kue", "benar": false },
+        { "id": "B", "text": "Donat dan Cake", "benar": true },
+        { "id": "C", "text": "Kue dan Pai", "benar": false },
+        { "id": "D", "text": "Cake dan Pai", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 34,
+      "title": "Diagram Olahraga Musim Dingin",
+      "emoji": "⛷️",
+      "pertanyaan": "Olahraga apa yang paling banyak peminatnya?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "⛷️ Ski", "value": 18, "color": "#06B6D4" },
+        { "name": "⛸️ Seluncur", "value": 22, "color": "#3B82F6" },
+        { "name": "🛷 Bobsled", "value": 8, "color": "#8B5CF6" },
+        { "name": "🏒 Hockey", "value": 15, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan olahraga musim dingin favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Ski", "benar": false },
+        { "id": "B", "text": "Seluncur", "benar": true },
+        { "id": "C", "text": "Bobsled", "benar": false },
+        { "id": "D", "text": "Hockey", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 35,
+      "title": "Diagram Pekerjaan Rumah",
+      "emoji": "🧹",
+      "pertanyaan": "Pekerjaan apa yang paling jarang dilakukan?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🧹 Menyapu", "value": 25, "color": "#10B981" },
+        { "name": "🧼 Mencuci", "value": 20, "color": "#3B82F6" },
+        { "name": "🍳 Memasak", "value": 28, "color": "#F59E0B" },
+        { "name": "🧺 Menyetrika", "value": 12, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan pekerjaan rumah favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Menyapu", "benar": false },
+        { "id": "B", "text": "Mencuci", "benar": false },
+        { "id": "C", "text": "Memasak", "benar": false },
+        { "id": "D", "text": "Menyetrika", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 36,
+      "title": "Diagram Kue Tradisional",
+      "emoji": "🥮",
+      "pertanyaan": "Berapa selisih kue lumpur dan klepon?",
+      "hint": "Kurangi nilai lumpur dengan klepon!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🥮 Kue Lumpur", "value": 12, "color": "#78350F" },
+        { "name": "🍡 Klepon", "value": 8, "color": "#10B981" },
+        { "name": "🍰 Bolu", "value": 15, "color": "#F59E0B" },
+        { "name": "🥧 Pai", "value": 10, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan kue tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "2 kue", "benar": false },
+        { "id": "B", "text": "3 kue", "benar": false },
+        { "id": "C", "text": "4 kue", "benar": true },
+        { "id": "D", "text": "5 kue", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 37,
+      "title": "Diagram Benda Langit",
+      "emoji": "🌙",
+      "pertanyaan": "Benda langit apa yang paling banyak diamati?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "⭐ Bintang", "value": 45, "color": "#F59E0B" },
+        { "name": "🌙 Bulan", "value": 30, "color": "#D1D5DB" },
+        { "name": "☀️ Matahari", "value": 35, "color": "#F97316" },
+        { "name": "🪐 Planet", "value": 15, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan benda langit yang diamati:",
+      "pilihan": [
+        { "id": "A", "text": "Bintang", "benar": true },
+        { "id": "B", "text": "Bulan", "benar": false },
+        { "id": "C", "text": "Matahari", "benar": false },
+        { "id": "D", "text": "Planet", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 38,
+      "title": "Diagram Peralatan Sekolah",
+      "emoji": "📏",
+      "pertanyaan": "Peralatan apa yang jumlahnya 15?",
+      "hint": "Cari batang dengan nilai 15!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "📏 Penggaris", "value": 20, "color": "#3B82F6" },
+        { "name": "✏️ Pensil", "value": 35, "color": "#F59E0B" },
+        { "name": "🖍️ Krayon", "value": 15, "color": "#EC4899" },
+        { "name": "📚 Buku", "value": 28, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan peralatan sekolah:",
+      "pilihan": [
+        { "id": "A", "text": "Penggaris", "benar": false },
+        { "id": "B", "text": "Pensil", "benar": false },
+        { "id": "C", "text": "Krayon", "benar": true },
+        { "id": "D", "text": "Buku", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 39,
+      "title": "Diagram Minuman Tradisional",
+      "emoji": "🍵",
+      "pertanyaan": "Minuman apa yang paling sedikit peminatnya?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍵 Teh", "value": 28, "color": "#059669" },
+        { "name": "☕ Kopi", "value": 32, "color": "#78350F" },
+        { "name": "🥛 Jahe", "value": 18, "color": "#F59E0B" },
+        { "name": "🍵 Wedang", "value": 22, "color": "#D97706" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan minuman tradisional favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Teh", "benar": false },
+        { "id": "B", "text": "Kopi", "benar": false },
+        { "id": "C", "text": "Jahe", "benar": true },
+        { "id": "D", "text": "Wedang", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 40,
+      "title": "Diagram Transportasi Umum",
+      "emoji": "🚌",
+      "pertanyaan": "Berapa total semua transportasi umum?",
+      "hint": "Jumlahkan semua nilai!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🚌 Bus", "value": 25, "color": "#EF4444" },
+        { "name": "🚆 Kereta", "value": 18, "color": "#3B82F6" },
+        { "name": "🚇 MRT", "value": 15, "color": "#8B5CF6" },
+        { "name": "🚕 Taksi", "value": 22, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan transportasi umum:",
+      "pilihan": [
+        { "id": "A", "text": "70 unit", "benar": false },
+        { "id": "B", "text": "80 unit", "benar": true },
+        { "id": "C", "text": "90 unit", "benar": false },
+        { "id": "D", "text": "100 unit", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 41,
+      "title": "Diagram Bunga Langka",
+      "emoji": "🌺",
+      "pertanyaan": "Bunga apa yang jumlahnya 8?",
+      "hint": "Cari batang setinggi 8!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🌺 Kamboja", "value": 8, "color": "#EC4899" },
+        { "name": "🌻 Matahari", "value": 12, "color": "#F59E0B" },
+        { "name": "🌹 Mawar", "value": 15, "color": "#EF4444" },
+        { "name": "🌸 Sakura", "value": 10, "color": "#FBCFE8" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan bunga langka:",
+      "pilihan": [
+        { "id": "A", "text": "Kamboja", "benar": true },
+        { "id": "B", "text": "Matahari", "benar": false },
+        { "id": "C", "text": "Mawar", "benar": false },
+        { "id": "D", "text": "Sakura", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 42,
+      "title": "Diagram Permainan Tradisional",
+      "emoji": "🪁",
+      "pertanyaan": "Permainan apa yang paling banyak dimainkan?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🪁 Layangan", "value": 25, "color": "#3B82F6" },
+        { "name": "🌀 Gasing", "value": 18, "color": "#10B981" },
+        { "name": "🏃 Congklak", "value": 22, "color": "#EC4899" },
+        { "name": "🪀 Yoyo", "value": 15, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan permainan tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "Layangan", "benar": true },
+        { "id": "B", "text": "Gasing", "benar": false },
+        { "id": "C", "text": "Congklak", "benar": false },
+        { "id": "D", "text": "Yoyo", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 43,
+      "title": "Diagram Buah Musiman",
+      "emoji": "🍉",
+      "pertanyaan": "Buah musiman apa yang paling sedikit?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🍉 Semangka", "value": 30, "color": "#10B981" },
+        { "name": "🍈 Melon", "value": 18, "color": "#84CC16" },
+        { "name": "🍑 Peach", "value": 12, "color": "#EC4899" },
+        { "name": "🍒 Ceri", "value": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan buah musiman:",
+      "pilihan": [
+        { "id": "A", "text": "Semangka", "benar": false },
+        { "id": "B", "text": "Melon", "benar": false },
+        { "id": "C", "text": "Peach", "benar": false },
+        { "id": "D", "text": "Ceri", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 44,
+      "title": "Diagram Alat Olahraga",
+      "emoji": "⚾",
+      "pertanyaan": "Alat olahraga apa yang jumlahnya 15?",
+      "hint": "Cari batang dengan nilai 15!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "⚽ Bola", "value": 25, "color": "#10B981" },
+        { "name": "🏸 Raquet", "value": 15, "color": "#3B82F6" },
+        { "name": "🏓 Bet", "value": 12, "color": "#F59E0B" },
+        { "name": "🥅 Gawang", "value": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan alat olahraga:",
+      "pilihan": [
+        { "id": "A", "text": "Bola", "benar": false },
+        { "id": "B", "text": "Raquet", "benar": true },
+        { "id": "C", "text": "Bet", "benar": false },
+        { "id": "D", "text": "Gawang", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 45,
+      "title": "Diagram Hewan Prasejarah",
+      "emoji": "🦖",
+      "pertanyaan": "Hewan prasejarah apa yang paling terkenal?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🦖 T-Rex", "value": 45, "color": "#10B981" },
+        { "name": "🦕 Brontosaurus", "value": 28, "color": "#3B82F6" },
+        { "name": "🦤 Dodo", "value": 12, "color": "#78350F" },
+        { "name": "🐅 Smilodon", "value": 22, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan hewan prasejarah:",
+      "pilihan": [
+        { "id": "A", "text": "T-Rex", "benar": true },
+        { "id": "B", "text": "Brontosaurus", "benar": false },
+        { "id": "C", "text": "Dodo", "benar": false },
+        { "id": "D", "text": "Smilodon", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 46,
+      "title": "Diagram Tarian Daerah",
+      "emoji": "💃",
+      "pertanyaan": "Tarian apa yang paling sedikit penarinya?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "💃 Bali", "value": 35, "color": "#EC4899" },
+        { "name": "🕺 Jaipong", "value": 28, "color": "#F59E0B" },
+        { "name": "💃 Saman", "value": 40, "color": "#10B981" },
+        { "name": "🕺 Tor-tor", "value": 18, "color": "#3B82F6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan tarian daerah:",
+      "pilihan": [
+        { "id": "A", "text": "Bali", "benar": false },
+        { "id": "B", "text": "Jaipong", "benar": false },
+        { "id": "C", "text": "Saman", "benar": false },
+        { "id": "D", "text": "Tor-tor", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 47,
+      "title": "Diagram Makanan Pedas",
+      "emoji": "🌶️",
+      "pertanyaan": "Makanan apa yang paling pedas?",
+      "hint": "Cari batang dengan level pedas tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🌶️ Sambal", "value": 10, "color": "#EF4444" },
+        { "name": "🍜 Mie Pedas", "value": 8, "color": "#F97316" },
+        { "name": "🍗 Ayam Pedas", "value": 9, "color": "#F59E0B" },
+        { "name": "🥘 Kimchi", "value": 7, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan tingkat kepedasan makanan:",
+      "pilihan": [
+        { "id": "A", "text": "Sambal", "benar": true },
+        { "id": "B", "text": "Mie Pedas", "benar": false },
+        { "id": "C", "text": "Ayam Pedas", "benar": false },
+        { "id": "D", "text": "Kimchi", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 48,
+      "title": "Diagram Pakaian Adat",
+      "emoji": "👘",
+      "pertanyaan": "Pakaian adat apa yang jumlahnya 12?",
+      "hint": "Cari batang setinggi 12!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "👘 Kimono", "value": 12, "color": "#EC4899" },
+        { "name": "🥻 Sari", "value": 18, "color": "#F97316" },
+        { "name": "👔 Hanbok", "value": 15, "color": "#3B82F6" },
+        { "name": "🧥 Cheongsam", "value": 10, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan pakaian adat:",
+      "pilihan": [
+        { "id": "A", "text": "Kimono", "benar": true },
+        { "id": "B", "text": "Sari", "benar": false },
+        { "id": "C", "text": "Hanbok", "benar": false },
+        { "id": "D", "text": "Cheongsam", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 49,
+      "title": "Diagram Alat Kebersihan",
+      "emoji": "🧽",
+      "pertanyaan": "Alat kebersihan apa yang paling banyak?",
+      "hint": "Cari batang tertinggi!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🧹 Sapu", "value": 25, "color": "#10B981" },
+        { "name": "🧽 Spons", "value": 18, "color": "#06B6D4" },
+        { "name": "🧴 Pembersih", "value": 22, "color": "#F59E0B" },
+        { "name": "🧻 Kain", "value": 20, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan alat kebersihan:",
+      "pilihan": [
+        { "id": "A", "text": "Sapu", "benar": true },
+        { "id": "B", "text": "Spons", "benar": false },
+        { "id": "C", "text": "Pembersih", "benar": false },
+        { "id": "D", "text": "Kain", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 50,
+      "title": "Diagram Benda Bersejarah",
+      "emoji": "🏺",
+      "pertanyaan": "Benda bersejarah apa yang paling langka?",
+      "hint": "Cari batang terpendek!",
+      "tipe": "diagram_batang",
+      "chartType": "bar",
+      "data": [
+        { "name": "🏺 Vas", "value": 8, "color": "#D97706" },
+        { "name": "🗿 Patung", "value": 12, "color": "#78350F" },
+        { "name": "⚱️ Guci", "value": 6, "color": "#8B5CF6" },
+        { "name": "🪨 Fosil", "value": 4, "color": "#6B7280" }
+      ],
+      "pertanyaanDetail": "Diagram menunjukkan benda bersejarah:",
+      "pilihan": [
+        { "id": "A", "text": "Vas", "benar": false },
+        { "id": "B", "text": "Patung", "benar": false },
+        { "id": "C", "text": "Guci", "benar": false },
+        { "id": "D", "text": "Fosil", "benar": true }
+      ],
+      "jawaban": "D"
+    }
+  ]
+}

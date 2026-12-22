@@ -1,0 +1,169 @@
+[
+  {
+    "title": "Bab 2 - Penjumlahan Sampai 10",
+    "description": "Belajar penjumlahan bilangan kecil melalui permainan interaktif yang seru.",
+    "keywords": [
+      "penjumlahan",
+      "tambah angka",
+      "hitung jumlah",
+      "bilangan sampai 10",
+      "matematika dasar",
+      "latihan berhitung"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 2",
+    "path": "/s1/bab2"
+  },
+  {
+    "title": "Bab 3 - Mengenal Pengurangan",
+    "description": "Pelajari konsep pengurangan melalui permainan sederhana dan menyenangkan.",
+    "keywords": [
+      "pengurangan",
+      "kurang angka",
+      "menghitung pengurangan",
+      "bilangan kecil",
+      "latihan berhitung",
+      "matematika dasar"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 3",
+    "path": "/s1/bab3"
+  },
+  {
+    "title": "Bab 4 - Mengenal Bentuk",
+    "description": "Belajar mengenal berbagai bentuk melalui permainan seru dan interaktif.",
+    "keywords": [
+      "bentuk bangun",
+      "geometri dasar",
+      "bentuk benda",
+      "lingkaran",
+      "persegi",
+      "segitiga"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 4",
+    "path": "/s1/bab4"
+  },
+  {
+    "title": "Bab 6 - Mengenal Penjumlahan dan Pengurangan",
+    "description": "Belajar penjumlahan dan pengurangan melalui permainan seru dan interaktif.",
+    "keywords": [
+      "penjumlahan",
+      "pengurangan",
+      "operasi hitung",
+      "tambah kurang",
+      "latihan berhitung",
+      "bilangan dasar"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 6",
+    "path": "/s2/bab6"
+  },
+  {
+    "title": "Bab 7 - Mengukur Panjang Benda",
+    "description": "Belajar membandingkan dan mengukur panjang benda di sekitar kita.",
+    "keywords": [
+      "panjang benda",
+      "mengukur panjang",
+      "membandingkan panjang",
+      "urutan panjang",
+      "satuan panjang",
+      "pengukuran benda"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 7",
+    "path": "/s2/bab7"
+  },
+  {
+    "title": "Bab 8 - Mengenal Diagram",
+    "description": "Belajar membaca dan membuat diagram dengan cara yang mudah dan menyenangkan.",
+    "keywords": [
+      "diagram",
+      "diagram gambar",
+      "diagram batang",
+      "data",
+      "tabel",
+      "grafik"
+    ],
+    "type": "chapter",
+    "chapter": "Bab 8",
+    "path": "/s2/bab8"
+  },
+  {
+    "title": "Home  /",
+    "path": "/",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Coming Soon",
+    "path": "/ComingSoon",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Enter Token",
+    "path": "/EnterToken",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Home",
+    "path": "/HomePage",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Panduan Penggunaan - E-Class MI Al-Ikhlas",
+    "description": "Panduan lengkap penggunaan aplikasi E-Class untuk guru dan siswa",
+    "keywords": [
+      "panduan",
+      "tutorial",
+      "cara menggunakan",
+      "e-class",
+      "game pembelajaran"
+    ],
+    "type": "guide",
+    "chapter": "",
+    "path": "/panduan"
+  },
+  {
+    "title": "Tentang Kami - MI Al-Ikhlas",
+    "description": "Profil sekolah dan informasi tentang platform E-Class",
+    "keywords": [
+      "tentang",
+      "profil",
+      "sejarah",
+      "visi misi",
+      "tim pengembang"
+    ],
+    "type": "about",
+    "chapter": "",
+    "path": "/tentang"
+  },
+  {
+    "title": "Token List",
+    "path": "/TokenList",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Try",
+    "path": "/Try",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  },
+  {
+    "title": "Try /",
+    "path": "/try",
+    "type": "page",
+    "description": "",
+    "keywords": []
+  }
+]

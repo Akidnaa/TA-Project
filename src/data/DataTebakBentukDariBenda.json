@@ -1,0 +1,434 @@
+{
+  "soalBank": [
+    {
+      "id": 1,
+      "image": "⏰",
+      "name": "JAM",
+      "description": "Alat penunjuk waktu yang memiliki jarum jam",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 2,
+      "image": "📏",
+      "name": "PENGGARIS",
+      "description": "Alat ukur yang digunakan untuk mengukur panjang",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 3,
+      "image": "📦",
+      "name": "KOTAK",
+      "description": "Tempat penyimpanan barang berbentuk persegi",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 4,
+      "image": "🚪",
+      "name": "PINTU",
+      "description": "Akses keluar masuk ruangan",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 5,
+      "image": "🍕",
+      "name": "PIZZA",
+      "description": "Makanan khas Italia dengan topping beragam",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 6,
+      "image": "⚽",
+      "name": "BOLA",
+      "description": "Benda bulat yang digunakan untuk bermain",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 7,
+      "image": "📺",
+      "name": "TELEVISI",
+      "description": "Alat untuk menonton acara dan film",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 8,
+      "image": "🧊",
+      "name": "ES BATU",
+      "description": "Air yang dibekukan berbentuk persegi",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 9,
+      "image": "🎈",
+      "name": "BALON",
+      "description": "Benda yang mengapung di udara dan berbentuk bulatt",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 10,
+      "image": "🍰",
+      "name": "KUE",
+      "description": "Makanan manis yang sering dipotong berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 11,
+      "image": "🪟",
+      "name": "JENDELA",
+      "description": "Bagian rumah yang berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 12,
+      "image": "🎁",
+      "name": "KADO",
+      "description": "Bungkusan berbentuk kotak berisi hadiah",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 13,
+      "image": "🌕",
+      "name": "BULAN",
+      "description": "Benda langit yang bersinar di malam hari",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 14,
+      "image": "📐",
+      "name": "SEGITIGA",
+      "description": "Alat ukur sudut yang berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 15,
+      "image": "▅",
+      "name": "HANDPHONE",
+      "description": "Alat komunikasi modern berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 16,
+      "image": "🧩",
+      "name": "PUZZLE",
+      "description": "Permainan menyusun gambar dalam potongan kecil",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 17,
+      "image": "🍊",
+      "name": "JERUK",
+      "description": "Buah berwarna oranye berbentuk bulat",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 18,
+      "image": "🏔️",
+      "name": "GUNUNG",
+      "description": "Permukaan tanah yang menjulang tinggi berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 19,
+      "image": "📘",
+      "name": "BUKU",
+      "description": "Kumpulan kertas yang dijilid berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 20,
+      "image": "🎲",
+      "name": "DADU",
+      "description": "Benda kubus yang digunakan untuk bermain monopoli",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 21,
+      "image": "🥧",
+      "name": "PIE",
+      "description": "Makanan penutup yang biasanya dipotong segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 22,
+      "image": "🪙",
+      "name": "KOIN",
+      "description": "Uang logam berbentuk bulat pipih",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 23,
+      "image": "🖼️",
+      "name": "GAMBAR",
+      "description": "Karya seni yang dibingkai persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 24,
+      "image": "🍫",
+      "name": "COKELAT BATANG",
+      "description": "Camilan manis berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 25,
+      "image": "🔲",
+      "name": "UANG KERTAS",
+      "description": "Alat pembayaran berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 26,
+      "image": "🍬",
+      "name": "PERMEN",
+      "description": "Camilan manis kecil berbentuk bulat",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 27,
+      "image": "🧈",
+      "name": "MENTEGA",
+      "description": "Lemak padat berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 28,
+      "image": "🚗",
+      "name": "BAN MOBIL",
+      "description": "Bagian mobil yang berbentuk lingkaran",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 29,
+      "image": "🗿",
+      "name": "PI RAMIDA",
+      "description": "Bangunan kuno Mesir berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 30,
+      "image": " ▇",
+      "name": "BATA",
+      "description": "Bahan bangunan berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 31,
+      "image": "🍩",
+      "name": "DONAT",
+      "description": "Kue berbentuk lingkaran dengan lubang di tengah",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 32,
+      "image": "🪞",
+      "name": "CERMIN",
+      "description": "Kaca untuk bercermin berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 33,
+      "image": "🍎",
+      "name": "APEL",
+      "description": "Buah berwarna merah berbentuk bulat",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 34,
+      "image": "🪨",
+      "name": "BATU",
+      "description": "Benda alam yang bisa berbentuk bulat",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 35,
+      "image": "📷",
+      "name": "FOTO",
+      "description": "Hasil jepretan kamera berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 36,
+      "image": "🎪",
+      "name": "TENDA",
+      "description": "Tempat berkemah berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 37,
+      "image": "🥨",
+      "name": "PRETZEL",
+      "description": "Camilan berbentuk lingkaran",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 38,
+      "image": "📄",
+      "name": "KERTAS",
+      "description": "Lembaran tipis berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 39,
+      "image": "🧀",
+      "name": "KEJU",
+      "description": "Makanan dari susu berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 40,
+      "image": "🪆",
+      "name": "BONEKA",
+      "description": "Mainan dengan kepala berbentuk lingkaran",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 41,
+      "image": "🧣",
+      "name": "SYAL",
+      "description": "Kain panjang berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 42,
+      "image": "🍉",
+      "name": "SEMANGKA",
+      "description": "Buah besar berbentuk bulat",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 43,
+      "image": "📭",
+      "name": "KOTAK SURAT",
+      "description": "Tempat surat berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 44,
+      "image": "🎄",
+      "name": "POHON NATAL",
+      "description": "Hiasan natal berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 45,
+      "image": "🥚",
+      "name": "TELUR",
+      "description": "Sumber protein berbentuk bulat lonjong",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 46,
+      "image": "🧴",
+      "name": "BOTOL LOTION",
+      "description": "Wadah berbentuk persegi panjang",
+      "correctShape": "Persegi Panjang",
+      "shapeImage": "▅"
+    },
+    {
+      "id": 47,
+      "image": "🍙",
+      "name": "ONIGIRI",
+      "description": "Makanan Jepang berbentuk segitiga",
+      "correctShape": "Segitiga",
+      "shapeImage": "🔺"
+    },
+    {
+      "id": 48,
+      "image": "🪘",
+      "name": "GENDANG",
+      "description": "Alat musik berbentuk lingkaran",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    },
+    {
+      "id": 49,
+      "image": "🧂",
+      "name": "GARAM",
+      "description": "Bumbu dapur dalam wadah persegi",
+      "correctShape": "Kotak",
+      "shapeImage": " ▇"
+    },
+    {
+      "id": 50,
+      "image": "🧸",
+      "name": "BONEKA BERUANG",
+      "description": "Mainan dengan kepala berbentuk lingkaran",
+      "correctShape": "Lingkaran",
+      "shapeImage": "🔴"
+    }
+  ],
+  "shapeOptions": [
+    {
+      "id": "Lingkaran",
+      "name": "Lingkaran",
+      "icon": "🔵",
+      "image": "🔴",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "Kotak",
+      "name": "Kotak",
+      "icon": " ▇",
+      "image": " ▇",
+      "color": "#10B981"
+    },
+    {
+      "id": "Segitiga",
+      "name": "Segitiga",
+      "icon": "🔺",
+      "image": "🔺",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "Persegi Panjang",
+      "name": "Persegi Panjang",
+      "icon": "▅",
+      "image": "▅",
+      "color": "#EF4444"
+    }
+  ]
+}

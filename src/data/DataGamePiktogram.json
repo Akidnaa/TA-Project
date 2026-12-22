@@ -1,0 +1,1219 @@
+{
+  "soalBank": [
+    {
+      "id": 1,
+      "title": "Piktogram Buah Favorit",
+      "emoji": "🍎",
+      "image": "🍌🍎🍊🍓",
+      "pertanyaan": "Berapa siswa yang suka buah PISANG?",
+      "hint": "Setiap ikon pisang mewakili 1 siswa",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍎", "label": "Apel", "count": 6, "color": "#EF4444" },
+        { "icon": "🍌", "label": "Pisang", "count": 4, "color": "#F59E0B" },
+        { "icon": "🍊", "label": "Jeruk", "count": 5, "color": "#F97316" },
+        { "icon": "🍓", "label": "Stroberi", "count": 3, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan buah favorit siswa:",
+      "pilihan": [
+        { "id": "A", "text": "3 siswa", "benar": false },
+        { "id": "B", "text": "4 siswa", "benar": true },
+        { "id": "C", "text": "5 siswa", "benar": false },
+        { "id": "D", "text": "6 siswa", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 2,
+      "title": "Piktogram Hewan Peliharaan",
+      "emoji": "🐶",
+      "image": "🐶🐱🐰🐦",
+      "pertanyaan": "Hewan apa yang paling banyak dipelihara?",
+      "hint": "Cari baris dengan ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐶", "label": "Anjing", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🐱", "label": "Kucing", "count": 5, "color": "#EC4899" },
+        { "icon": "🐰", "label": "Kelinci", "count": 3, "color": "#F97316" },
+        { "icon": "🐦", "label": "Burung", "count": 4, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan peliharaan:",
+      "pilihan": [
+        { "id": "A", "text": "Anjing", "benar": true },
+        { "id": "B", "text": "Kucing", "benar": false },
+        { "id": "C", "text": "Kelinci", "benar": false },
+        { "id": "D", "text": "Burung", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 3,
+      "title": "Piktogram Warna Seragam",
+      "emoji": "👕",
+      "image": "🔴🔵🟢🟡",
+      "pertanyaan": "Berapa total siswa yang memakai seragam?",
+      "hint": "Jumlahkan semua ikon siswa",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🔴", "label": "Merah", "count": 8, "color": "#EF4444" },
+        { "icon": "🔵", "label": "Biru", "count": 6, "color": "#3B82F6" },
+        { "icon": "🟢", "label": "Hijau", "count": 5, "color": "#10B981" },
+        { "icon": "🟡", "label": "Kuning", "count": 7, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan warna seragam:",
+      "pilihan": [
+        { "id": "A", "text": "24 siswa", "benar": false },
+        { "id": "B", "text": "25 siswa", "benar": false },
+        { "id": "C", "text": "26 siswa", "benar": true },
+        { "id": "D", "text": "27 siswa", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 4,
+      "title": "Piktogram Transportasi Sekolah",
+      "emoji": "🚌",
+      "image": "🚗🛵🚶‍♂️🚲",
+      "pertanyaan": "Berapa selisih siswa naik motor dan sepeda?",
+      "hint": "Kurangi jumlah sepeda dari motor",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🚗", "label": "Mobil", "count": 4, "color": "#3B82F6" },
+        { "icon": "🛵", "label": "Motor", "count": 9, "color": "#F59E0B" },
+        { "icon": "🚲", "label": "Sepeda", "count": 6, "color": "#10B981" },
+        { "icon": "🚶", "label": "Jalan", "count": 5, "color": "#6B7280" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan transportasi ke sekolah:",
+      "pilihan": [
+        { "id": "A", "text": "2 siswa", "benar": false },
+        { "id": "B", "text": "3 siswa", "benar": true },
+        { "id": "C", "text": "4 siswa", "benar": false },
+        { "id": "D", "text": "5 siswa", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 5,
+      "title": "Piktogram Olahraga Favorit",
+      "emoji": "⚽",
+      "image": "⚽🏀🏸🏊",
+      "pertanyaan": "Olahraga apa yang dipilih 5 siswa?",
+      "hint": "Cari baris dengan 5 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "⚽", "label": "Sepak Bola", "count": 8, "color": "#10B981" },
+        { "icon": "🏀", "label": "Basket", "count": 6, "color": "#EF4444" },
+        { "icon": "🏸", "label": "Badminton", "count": 5, "color": "#3B82F6" },
+        { "icon": "🏊", "label": "Renang", "count": 7, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan olahraga favorit:",
+      "pilihan": [
+        { "id": "A", "text": "Sepak Bola", "benar": false },
+        { "id": "B", "text": "Basket", "benar": false },
+        { "id": "C", "text": "Badminton", "benar": true },
+        { "id": "D", "text": "Renang", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 6,
+      "title": "Piktogram Alat Tulis",
+      "emoji": "✏️",
+      "image": "✏️📏✂️📚",
+      "pertanyaan": "Berapa jumlah pensil dan penggaris?",
+      "hint": "Jumlahkan ikon pensil dan penggaris",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "✏️", "label": "Pensil", "count": 7, "color": "#F59E0B" },
+        { "icon": "📏", "label": "Penggaris", "count": 4, "color": "#3B82F6" },
+        { "icon": "✂️", "label": "Gunting", "count": 3, "color": "#EF4444" },
+        { "icon": "📚", "label": "Buku", "count": 6, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat tulis:",
+      "pilihan": [
+        { "id": "A", "text": "10", "benar": false },
+        { "id": "B", "text": "11", "benar": true },
+        { "id": "C", "text": "12", "benar": false },
+        { "id": "D", "text": "13", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 7,
+      "title": "Piktogram Makanan Ringan",
+      "emoji": "🍕",
+      "image": "🍕🍔🍟🌭",
+      "pertanyaan": "Makanan apa yang paling sedikit dipilih?",
+      "hint": "Cari baris dengan ikon paling sedikit",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍕", "label": "Pizza", "count": 9, "color": "#EF4444" },
+        { "icon": "🍔", "label": "Burger", "count": 7, "color": "#F59E0B" },
+        {
+          "icon": "🍟",
+          "label": "Kentang Goreng",
+          "count": 5,
+          "color": "#F97316"
+        },
+        { "icon": "🌭", "label": "Hotdog", "count": 3, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan makanan ringan:",
+      "pilihan": [
+        { "id": "A", "text": "Pizza", "benar": false },
+        { "id": "B", "text": "Burger", "benar": false },
+        { "id": "C", "text": "Kentang Goreng", "benar": false },
+        { "id": "D", "text": "Hotdog", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 8,
+      "title": "Piktomat Profesi Orang Tua",
+      "emoji": "👨‍⚕️",
+      "image": "👨‍⚕️👩‍🏫👨‍🌾👩‍💻",
+      "pertanyaan": "Berapa siswa yang orang tuanya guru?",
+      "hint": "Hitung ikon guru",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "👨‍⚕️", "label": "Dokter", "count": 3, "color": "#06B6D4" },
+        { "icon": "👩‍🏫", "label": "Guru", "count": 8, "color": "#EC4899" },
+        { "icon": "👨‍🌾", "label": "Petani", "count": 4, "color": "#10B981" },
+        { "icon": "👩‍💻", "label": "Programmer", "count": 5, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan profesi orang tua:",
+      "pilihan": [
+        { "id": "A", "text": "3 siswa", "benar": false },
+        { "id": "B", "text": "4 siswa", "benar": false },
+        { "id": "C", "text": "5 siswa", "benar": false },
+        { "id": "D", "text": "8 siswa", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 9,
+      "title": "Piktogram Minuman Kesukaan",
+      "emoji": "🥤",
+      "image": "🥤☕🧃🥛",
+      "pertanyaan": "Berapa total siswa yang suka minuman?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🥤", "label": "Soda", "count": 6, "color": "#F59E0B" },
+        { "icon": "☕", "label": "Kopi", "count": 4, "color": "#8B4513" },
+        { "icon": "🧃", "label": "Jus", "count": 7, "color": "#10B981" },
+        { "icon": "🥛", "label": "Susu", "count": 5, "color": "#3B82F6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan minuman kesukaan:",
+      "pilihan": [
+        { "id": "A", "text": "20 siswa", "benar": false },
+        { "id": "B", "text": "21 siswa", "benar": false },
+        { "id": "C", "text": "22 siswa", "benar": true },
+        { "id": "D", "text": "23 siswa", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 10,
+      "title": "Piktogram Permainan Tradisional",
+      "emoji": "🪁",
+      "image": "🪁🏸🎯🪀",
+      "pertanyaan": "Permainan apa yang paling banyak dimainkan?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        {
+          "icon": "🪁",
+          "label": "Layang-layang",
+          "count": 5,
+          "color": "#EF4444"
+        },
+        { "icon": "🏸", "label": "Badminton", "count": 8, "color": "#F59E0B" },
+        { "icon": "🎯", "label": "Dart", "count": 4, "color": "#3B82F6" },
+        { "icon": "🪀", "label": "Yo-yo", "count": 3, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan permainan tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "Layang-layang", "benar": false },
+        { "id": "B", "text": "Badminton", "benar": true },
+        { "id": "C", "text": "Dart", "benar": false },
+        { "id": "D", "text": "Yo-yo", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 11,
+      "title": "Piktogram Sayuran",
+      "emoji": "🥕",
+      "image": "🥕🍅🥦🌽",
+      "pertanyaan": "Berapa selisih wortel dan brokoli?",
+      "hint": "Kurangi jumlah brokoli dari wortel",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🥕", "label": "Wortel", "count": 8, "color": "#F97316" },
+        { "icon": "🍅", "label": "Tomat", "count": 6, "color": "#EF4444" },
+        { "icon": "🥦", "label": "Brokoli", "count": 5, "color": "#10B981" },
+        { "icon": "🌽", "label": "Jagung", "count": 7, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan sayuran:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 12,
+      "title": "Piktogram Hewan Ternak",
+      "emoji": "🐄",
+      "image": "🐄🐑🐓🐖",
+      "pertanyaan": "Berapa total hewan ternak?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐄", "label": "Sapi", "count": 5, "color": "#6B7280" },
+        { "icon": "🐑", "label": "Domba", "count": 7, "color": "#EC4899" },
+        { "icon": "🐓", "label": "Ayam", "count": 9, "color": "#F59E0B" },
+        { "icon": "🐖", "label": "Babi", "count": 4, "color": "#F97316" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan ternak:",
+      "pilihan": [
+        { "id": "A", "text": "23", "benar": false },
+        { "id": "B", "text": "24", "benar": false },
+        { "id": "C", "text": "25", "benar": true },
+        { "id": "D", "text": "26", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 13,
+      "title": "Piktogram Kendaraan",
+      "emoji": "🚒",
+      "image": "🚒🚓🚑🚲",
+      "pertanyaan": "Kendaraan apa yang jumlahnya 6?",
+      "hint": "Cari baris dengan 6 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🚒", "label": "Pemadam", "count": 4, "color": "#EF4444" },
+        { "icon": "🚓", "label": "Polisi", "count": 6, "color": "#3B82F6" },
+        { "icon": "🚑", "label": "Ambulans", "count": 5, "color": "#EC4899" },
+        { "icon": "🚲", "label": "Sepeda", "count": 8, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan kendaraan:",
+      "pilihan": [
+        { "id": "A", "text": "Pemadam", "benar": false },
+        { "id": "B", "text": "Polisi", "benar": true },
+        { "id": "C", "text": "Ambulans", "benar": false },
+        { "id": "D", "text": "Sepeda", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 14,
+      "title": "Piktogram Benda di Kelas",
+      "emoji": "🪑",
+      "image": "🪑📖🖍️🎒",
+      "pertanyaan": "Berapa jumlah meja dan kursi?",
+      "hint": "Jumlahkan meja dan kursi",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🪑", "label": "Kursi", "count": 10, "color": "#8B5CF6" },
+        { "icon": "📖", "label": "Buku", "count": 7, "color": "#F59E0B" },
+        { "icon": "🖍️", "label": "Krayon", "count": 5, "color": "#EF4444" },
+        { "icon": "🎒", "label": "Tas", "count": 8, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan benda di kelas:",
+      "pilihan": [
+        { "id": "A", "text": "10", "benar": true },
+        { "id": "B", "text": "11", "benar": false },
+        { "id": "C", "text": "12", "benar": false },
+        { "id": "D", "text": "13", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 15,
+      "title": "Piktogram Cuaca",
+      "emoji": "☀️",
+      "image": "☀️☁️🌧️⛅",
+      "pertanyaan": "Cuaca apa yang paling sering terjadi?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "☀️", "label": "Cerah", "count": 12, "color": "#F59E0B" },
+        { "icon": "☁️", "label": "Berawan", "count": 7, "color": "#6B7280" },
+        { "icon": "🌧️", "label": "Hujan", "count": 5, "color": "#3B82F6" },
+        {
+          "icon": "⛅",
+          "label": "Berawan Sebagian",
+          "count": 8,
+          "color": "#9CA3AF"
+        }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan cuaca:",
+      "pilihan": [
+        { "id": "A", "text": "Cerah", "benar": true },
+        { "id": "B", "text": "Berawan", "benar": false },
+        { "id": "C", "text": "Hujan", "benar": false },
+        { "id": "D", "text": "Berawan Sebagian", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 16,
+      "title": "Piktogram Bunga",
+      "emoji": "🌻",
+      "image": "🌻🌹🌸🌺",
+      "pertanyaan": "Berapa selisih bunga mawar dan bunga matahari?",
+      "hint": "Kurangi bunga matahari dari mawar",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🌻", "label": "Matahari", "count": 7, "color": "#F59E0B" },
+        { "icon": "🌹", "label": "Mawar", "count": 9, "color": "#EF4444" },
+        { "icon": "🌸", "label": "Sakura", "count": 5, "color": "#EC4899" },
+        { "icon": "🌺", "label": "Kamboja", "count": 6, "color": "#F97316" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan bunga:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": true },
+        { "id": "B", "text": "3", "benar": false },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 17,
+      "title": "Piktogram Alat Musik",
+      "emoji": "🎸",
+      "image": "🎸🎹🥁🎺",
+      "pertanyaan": "Alat musik apa yang dipilih 8 siswa?",
+      "hint": "Cari baris dengan 8 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🎸", "label": "Gitar", "count": 8, "color": "#F59E0B" },
+        { "icon": "🎹", "label": "Piano", "count": 5, "color": "#3B82F6" },
+        { "icon": "🥁", "label": "Drum", "count": 7, "color": "#EF4444" },
+        { "icon": "🎺", "label": "Terompet", "count": 4, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat musik:",
+      "pilihan": [
+        { "id": "A", "text": "Gitar", "benar": true },
+        { "id": "B", "text": "Piano", "benar": false },
+        { "id": "C", "text": "Drum", "benar": false },
+        { "id": "D", "text": "Terompet", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 18,
+      "title": "Piktogram Warna Kesukaan",
+      "emoji": "🎨",
+      "image": "❤️💙💚💛",
+      "pertanyaan": "Berapa total siswa?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "❤️", "label": "Merah", "count": 9, "color": "#EF4444" },
+        { "icon": "💙", "label": "Biru", "count": 7, "color": "#3B82F6" },
+        { "icon": "💚", "label": "Hijau", "count": 6, "color": "#10B981" },
+        { "icon": "💛", "label": "Kuning", "count": 8, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan warna kesukaan:",
+      "pilihan": [
+        { "id": "A", "text": "28", "benar": false },
+        { "id": "B", "text": "29", "benar": false },
+        { "id": "C", "text": "30", "benar": true },
+        { "id": "D", "text": "31", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 19,
+      "title": "Piktogram Perlengkapan Olahraga",
+      "emoji": "🏀",
+      "image": "🏀⚽🎾🏈",
+      "pertanyaan": "Bola apa yang paling sedikit?",
+      "hint": "Cari ikon paling sedikit",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🏀", "label": "Basket", "count": 7, "color": "#F59E0B" },
+        { "icon": "⚽", "label": "Sepak Bola", "count": 9, "color": "#10B981" },
+        { "icon": "🎾", "label": "Tenis", "count": 4, "color": "#EF4444" },
+        {
+          "icon": "🏈",
+          "label": "Sepak Bola Amerika",
+          "count": 5,
+          "color": "#8B5CF6"
+        }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan perlengkapan olahraga:",
+      "pilihan": [
+        { "id": "A", "text": "Basket", "benar": false },
+        { "id": "B", "text": "Sepak Bola", "benar": false },
+        { "id": "C", "text": "Tenis", "benar": true },
+        { "id": "D", "text": "Sepak Bola Amerika", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 20,
+      "title": "Piktogram Mata Pelajaran",
+      "emoji": "📐",
+      "image": "📐📖🧪🎨",
+      "pertanyaan": "Mata pelajaran apa yang paling disukai?",
+      "hint": "Cari baris dengan ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "📐", "label": "Matematika", "count": 8, "color": "#3B82F6" },
+        {
+          "icon": "📖",
+          "label": "Bahasa Indonesia",
+          "count": 6,
+          "color": "#10B981"
+        },
+        { "icon": "🧪", "label": "IPA", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🎨", "label": "Seni", "count": 9, "color": "#EC4899" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan mata pelajaran:",
+      "pilihan": [
+        { "id": "A", "text": "Matematika", "benar": false },
+        { "id": "B", "text": "Bahasa Indonesia", "benar": false },
+        { "id": "C", "text": "IPA", "benar": false },
+        { "id": "D", "text": "Seni", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 21,
+      "title": "Piktogram Buah-buahan (2)",
+      "emoji": "🍉",
+      "image": "🍉🍇🍒🥝",
+      "pertanyaan": "Berapa jumlah buah anggur dan ceri?",
+      "hint": "Jumlahkan anggur dan ceri",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍉", "label": "Semangka", "count": 5, "color": "#10B981" },
+        { "icon": "🍇", "label": "Anggur", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🍒", "label": "Ceri", "count": 6, "color": "#EF4444" },
+        { "icon": "🥝", "label": "Kiwi", "count": 4, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan buah-buahan:",
+      "pilihan": [
+        { "id": "A", "text": "11", "benar": false },
+        { "id": "B", "text": "12", "benar": false },
+        { "id": "C", "text": "13", "benar": true },
+        { "id": "D", "text": "14", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 22,
+      "title": "Piktogram Hewan Laut",
+      "emoji": "🐟",
+      "image": "🐟🐠🐡🐙",
+      "pertanyaan": "Berapa selisih ikan badut dan gurita?",
+      "hint": "Kurangi gurita dari ikan badut",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐟", "label": "Ikan Mas", "count": 8, "color": "#F97316" },
+        {
+          "icon": "🐠",
+          "label": "Ikan Badut",
+          "count": 10,
+          "color": "#EF4444"
+        },
+        {
+          "icon": "🐡",
+          "label": "Ikan Buntal",
+          "count": 6,
+          "color": "#F59E0B"
+        },
+        { "icon": "🐙", "label": "Gurita", "count": 5, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan laut:",
+      "pilihan": [
+        { "id": "A", "text": "3", "benar": false },
+        { "id": "B", "text": "4", "benar": false },
+        { "id": "C", "text": "5", "benar": true },
+        { "id": "D", "text": "6", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 23,
+      "title": "Piktogram Perlengkapan Sekolah",
+      "emoji": "📓",
+      "image": "📓📏✏️📎",
+      "pertanyaan": "Berapa total perlengkapan sekolah?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "📓", "label": "Buku Tulis", "count": 9, "color": "#3B82F6" },
+        { "icon": "📏", "label": "Penggaris", "count": 5, "color": "#F59E0B" },
+        { "icon": "✏️", "label": "Pensil", "count": 8, "color": "#10B981" },
+        { "icon": "📎", "label": "Klip Kertas", "count": 7, "color": "#6B7280" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan perlengkapan sekolah:",
+      "pilihan": [
+        { "id": "A", "text": "27", "benar": false },
+        { "id": "B", "text": "28", "benar": false },
+        { "id": "C", "text": "29", "benar": true },
+        { "id": "D", "text": "30", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 24,
+      "title": "Piktogram Makanan Penutup",
+      "emoji": "🍰",
+      "image": "🍰🍦🍪🍩",
+      "pertanyaan": "Makanan penutup apa yang paling disukai?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍰", "label": "Kue", "count": 11, "color": "#EC4899" },
+        { "icon": "🍦", "label": "Es Krim", "count": 9, "color": "#F59E0B" },
+        { "icon": "🍪", "label": "Biskuit", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🍩", "label": "Donat", "count": 10, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan makanan penutup:",
+      "pilihan": [
+        { "id": "A", "text": "Kue", "benar": true },
+        { "id": "B", "text": "Es Krim", "benar": false },
+        { "id": "C", "text": "Biskuit", "benar": false },
+        { "id": "D", "text": "Donat", "benar": false }
+      ],
+      "jawaban": "A"
+    },
+    {
+      "id": 25,
+      "title": "Piktogram Program TV",
+      "emoji": "📺",
+      "image": "📺🎬🎤🎭",
+      "pertanyaan": "Program TV apa yang dipilih 6 siswa?",
+      "hint": "Cari baris dengan 6 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "📺", "label": "Kartun", "count": 9, "color": "#F59E0B" },
+        { "icon": "🎬", "label": "Film", "count": 7, "color": "#3B82F6" },
+        { "icon": "🎤", "label": "Musik", "count": 6, "color": "#EC4899" },
+        { "icon": "🎭", "label": "Drama", "count": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan program TV:",
+      "pilihan": [
+        { "id": "A", "text": "Kartun", "benar": false },
+        { "id": "B", "text": "Film", "benar": false },
+        { "id": "C", "text": "Musik", "benar": true },
+        { "id": "D", "text": "Drama", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 26,
+      "title": "Piktomotor Hewan Buas",
+      "emoji": "🦁",
+      "image": "🦁🐯🦒🦍",
+      "pertanyaan": "Berapa selisih singa dan harimau?",
+      "hint": "Kurangi harimau dari singa",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🦁", "label": "Singa", "count": 8, "color": "#F59E0B" },
+        { "icon": "🐯", "label": "Harimau", "count": 5, "color": "#F97316" },
+        { "icon": "🦒", "label": "Jerapah", "count": 7, "color": "#10B981" },
+        { "icon": "🦍", "label": "Gorila", "count": 6, "color": "#6B7280" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan buas:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 27,
+      "title": "Piktogram Sayuran (2)",
+      "emoji": "🥬",
+      "image": "🥬🥒🥔🧅",
+      "pertanyaan": "Berapa total sayuran?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🥬", "label": "Sawi", "count": 6, "color": "#10B981" },
+        { "icon": "🥒", "label": "Timun", "count": 5, "color": "#F59E0B" },
+        { "icon": "🥔", "label": "Kentang", "count": 8, "color": "#8B5CF6" },
+        { "icon": "🧅", "label": "Bawang", "count": 4, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan sayuran:",
+      "pilihan": [
+        { "id": "A", "text": "21", "benar": false },
+        { "id": "B", "text": "22", "benar": false },
+        { "id": "C", "text": "23", "benar": true },
+        { "id": "D", "text": "24", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 28,
+      "title": "Piktogram Minuman (2)",
+      "emoji": "🧃",
+      "image": "🧃🥤🧋🥛",
+      "pertanyaan": "Minuman apa yang paling sedikit?",
+      "hint": "Cari ikon paling sedikit",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🧃", "label": "Jus Kotak", "count": 7, "color": "#F97316" },
+        { "icon": "🥤", "label": "Soda", "count": 9, "color": "#3B82F6" },
+        { "icon": "🧋", "label": "Bubble Tea", "count": 5, "color": "#EC4899" },
+        { "icon": "🥛", "label": "Susu", "count": 8, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan minuman:",
+      "pilihan": [
+        { "id": "A", "text": "Jus Kotak", "benar": false },
+        { "id": "B", "text": "Soda", "benar": false },
+        { "id": "C", "text": "Bubble Tea", "benar": true },
+        { "id": "D", "text": "Susu", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 29,
+      "title": "Piktogram Alat Kebersihan",
+      "emoji": "🧹",
+      "image": "🧹🧽🧺🧼",
+      "pertanyaan": "Berapa selisih sapu dan spons?",
+      "hint": "Kurangi spons dari sapu",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🧹", "label": "Sapu", "count": 7, "color": "#F59E0B" },
+        { "icon": "🧽", "label": "Spons", "count": 4, "color": "#06B6D4" },
+        { "icon": "🧺", "label": "Keranjang", "count": 5, "color": "#8B5CF6" },
+        { "icon": "🧼", "label": "Sabun", "count": 6, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat kebersihan:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 30,
+      "title": "Piktogram Cita-cita",
+      "emoji": "👩‍✈️",
+      "image": "👩‍✈️👨‍🚒👩‍⚕️👨‍🍳",
+      "pertanyaan": "Cita-cita apa yang paling banyak?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "👩‍✈️", "label": "Pilot", "count": 8, "color": "#3B82F6" },
+        { "icon": "👨‍🚒", "label": "Pemadam", "count": 6, "color": "#EF4444" },
+        { "icon": "👩‍⚕️", "label": "Dokter", "count": 10, "color": "#EC4899" },
+        { "icon": "👨‍🍳", "label": "Koki", "count": 7, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan cita-cita:",
+      "pilihan": [
+        { "id": "A", "text": "Pilot", "benar": false },
+        { "id": "B", "text": "Pemadam", "benar": false },
+        { "id": "C", "text": "Dokter", "benar": true },
+        { "id": "D", "text": "Koki", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 31,
+      "title": "Piktogram Transportasi Umum",
+      "emoji": "🚆",
+      "image": "🚆🚌🚕🏍️",
+      "pertanyaan": "Berapa total kendaraan umum?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🚆", "label": "Kereta", "count": 6, "color": "#3B82F6" },
+        { "icon": "🚌", "label": "Bus", "count": 9, "color": "#F59E0B" },
+        { "icon": "🚕", "label": "Taksi", "count": 5, "color": "#10B981" },
+        { "icon": "🏍️", "label": "Motor", "count": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan transportasi umum:",
+      "pilihan": [
+        { "id": "A", "text": "26", "benar": false },
+        { "id": "B", "text": "27", "benar": false },
+        { "id": "C", "text": "28", "benar": true },
+        { "id": "D", "text": "29", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 32,
+      "title": "Piktogram Hewan Serangga",
+      "emoji": "🐝",
+      "image": "🐝🐞🦋🐜",
+      "pertanyaan": "Serangga apa yang jumlahnya 5?",
+      "hint": "Cari baris dengan 5 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐝", "label": "Lebah", "count": 7, "color": "#F59E0B" },
+        { "icon": "🐞", "label": "Kepik", "count": 5, "color": "#EF4444" },
+        { "icon": "🦋", "label": "Kupu-kupu", "count": 9, "color": "#EC4899" },
+        { "icon": "🐜", "label": "Semut", "count": 8, "color": "#6B7280" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan serangga:",
+      "pilihan": [
+        { "id": "A", "text": "Lebah", "benar": false },
+        { "id": "B", "text": "Kepik", "benar": true },
+        { "id": "C", "text": "Kupu-kupu", "benar": false },
+        { "id": "D", "text": "Semut", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 33,
+      "title": "Piktogram Pekerjaan (2)",
+      "emoji": "👨‍🔧",
+      "image": "👨‍🔧👩‍🎨👨‍🏫👩‍🔬",
+      "pertanyaan": "Berapa selisih montir dan ilmuwan?",
+      "hint": "Kurangi ilmuwan dari montir",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "👨‍🔧", "label": "Montir", "count": 8, "color": "#F59E0B" },
+        { "icon": "👩‍🎨", "label": "Pelukis", "count": 6, "color": "#EC4899" },
+        { "icon": "👨‍🏫", "label": "Guru", "count": 9, "color": "#3B82F6" },
+        { "icon": "👩‍🔬", "label": "Ilmuwan", "count": 5, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan pekerjaan:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 34,
+      "title": "Piktogram Benda Langit",
+      "emoji": "🌙",
+      "image": "🌙⭐☀️🌍",
+      "pertanyaan": "Berapa total benda langit?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🌙", "label": "Bulan", "count": 5, "color": "#6B7280" },
+        { "icon": "⭐", "label": "Bintang", "count": 10, "color": "#F59E0B" },
+        { "icon": "☀️", "label": "Matahari", "count": 7, "color": "#F97316" },
+        { "icon": "🌍", "label": "Bumi", "count": 4, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan benda langit:",
+      "pilihan": [
+        { "id": "A", "text": "24", "benar": false },
+        { "id": "B", "text": "25", "benar": false },
+        { "id": "C", "text": "26", "benar": true },
+        { "id": "D", "text": "27", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 35,
+      "title": "Piktogram Perlengkapan Mandi",
+      "emoji": "🪣",
+      "image": "🪣🧴🧽🪥",
+      "pertanyaan": "Perlengkapan mandi apa yang paling banyak?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🪣", "label": "Ember", "count": 6, "color": "#3B82F6" },
+        { "icon": "🧴", "label": "Shampoo", "count": 8, "color": "#EC4899" },
+        { "icon": "🧽", "label": "Spons", "count": 5, "color": "#F59E0B" },
+        { "icon": "🪥", "label": "Sikat Gigi", "count": 9, "color": "#06B6D4" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan perlengkapan mandi:",
+      "pilihan": [
+        { "id": "A", "text": "Ember", "benar": false },
+        { "id": "B", "text": "Shampoo", "benar": false },
+        { "id": "C", "text": "Spons", "benar": false },
+        { "id": "D", "text": "Sikat Gigi", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 36,
+      "title": "Piktogram Sayuran (3)",
+      "emoji": "🌶️",
+      "image": "🌶️🥦🍆🥑",
+      "pertanyaan": "Berapa selisih cabai dan terong?",
+      "hint": "Kurangi terong dari cabai",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🌶️", "label": "Cabai", "count": 9, "color": "#EF4444" },
+        { "icon": "🥦", "label": "Brokoli", "count": 7, "color": "#10B981" },
+        { "icon": "🍆", "label": "Terong", "count": 5, "color": "#8B5CF6" },
+        { "icon": "🥑", "label": "Alpukat", "count": 8, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan sayuran:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": false },
+        { "id": "C", "text": "4", "benar": true },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 37,
+      "title": "Piktogram Olahraga Air",
+      "emoji": "🏄",
+      "image": "🏄🏊🚣🤽",
+      "pertanyaan": "Olahraga air apa yang dipilih 7 siswa?",
+      "hint": "Cari baris dengan 7 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🏄", "label": "Selancar", "count": 6, "color": "#06B6D4" },
+        { "icon": "🏊", "label": "Renang", "count": 9, "color": "#3B82F6" },
+        { "icon": "🚣", "label": "Dayung", "count": 7, "color": "#10B981" },
+        { "icon": "🤽", "label": "Polo Air", "count": 5, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan olahraga air:",
+      "pilihan": [
+        { "id": "A", "text": "Selancar", "benar": false },
+        { "id": "B", "text": "Renang", "benar": false },
+        { "id": "C", "text": "Dayung", "benar": true },
+        { "id": "D", "text": "Polo Air", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 38,
+      "title": "Piktogram Alat Dapur",
+      "emoji": "🔪",
+      "image": "🔪🍳🥄🍲",
+      "pertanyaan": "Berapa total alat dapur?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🔪", "label": "Pisau", "count": 7, "color": "#6B7280" },
+        { "icon": "🍳", "label": "Wajan", "count": 5, "color": "#F59E0B" },
+        { "icon": "🥄", "label": "Sendok", "count": 9, "color": "#3B82F6" },
+        { "icon": "🍲", "label": "Panci", "count": 6, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat dapur:",
+      "pilihan": [
+        { "id": "A", "text": "25", "benar": false },
+        { "id": "B", "text": "26", "benar": false },
+        { "id": "C", "text": "27", "benar": true },
+        { "id": "D", "text": "28", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 39,
+      "title": "Piktogram Jenis Olahraga (2)",
+      "emoji": "🥋",
+      "image": "🥋🥊🏋️🤺",
+      "pertanyaan": "Olahraga apa yang paling sedikit?",
+      "hint": "Cari ikon paling sedikit",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🥋", "label": "Karate", "count": 8, "color": "#F59E0B" },
+        { "icon": "🥊", "label": "Tinju", "count": 6, "color": "#EF4444" },
+        {
+          "icon": "🏋️",
+          "label": "Angkat Besi",
+          "count": 9,
+          "color": "#3B82F6"
+        },
+        { "icon": "🤺", "label": "Anggar", "count": 5, "color": "#8B5CF6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan jenis olahraga:",
+      "pilihan": [
+        { "id": "A", "text": "Karate", "benar": false },
+        { "id": "B", "text": "Tinju", "benar": false },
+        { "id": "C", "text": "Angkat Besi", "benar": false },
+        { "id": "D", "text": "Anggar", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 40,
+      "title": "Piktogram Mainan",
+      "emoji": "🧸",
+      "image": "🧸🚂🪁🎮",
+      "pertanyaan": "Berapa selisih boneka beruang dan kereta mainan?",
+      "hint": "Kurangi kereta dari boneka",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        {
+          "icon": "🧸",
+          "label": "Boneka Beruang",
+          "count": 10,
+          "color": "#F59E0B"
+        },
+        {
+          "icon": "🚂",
+          "label": "Kereta Mainan",
+          "count": 7,
+          "color": "#EF4444"
+        },
+        { "icon": "🪁", "label": "Layangan", "count": 5, "color": "#3B82F6" },
+        { "icon": "🎮", "label": "Game", "count": 8, "color": "#10B981" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan mainan:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 41,
+      "title": "Piktogram Buah (3)",
+      "emoji": "🍑",
+      "image": "🍑🍍🥭🍎",
+      "pertanyaan": "Buah apa yang jumlahnya 8?",
+      "hint": "Cari baris dengan 8 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍑", "label": "Persik", "count": 6, "color": "#EC4899" },
+        { "icon": "🍍", "label": "Nanas", "count": 8, "color": "#F59E0B" },
+        { "icon": "🥭", "label": "Mangga", "count": 7, "color": "#F97316" },
+        { "icon": "🍎", "label": "Apel", "count": 9, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan buah:",
+      "pilihan": [
+        { "id": "A", "text": "Persik", "benar": false },
+        { "id": "B", "text": "Nanas", "benar": true },
+        { "id": "C", "text": "Mangga", "benar": false },
+        { "id": "D", "text": "Apel", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 42,
+      "title": "Piktogram Hewan Darat",
+      "emoji": "🐘",
+      "image": "🐘🦏🐪🐫",
+      "pertanyaan": "Berapa total hewan darat?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐘", "label": "Gajah", "count": 5, "color": "#6B7280" },
+        { "icon": "🦏", "label": "Badak", "count": 4, "color": "#8B5CF6" },
+        { "icon": "🐪", "label": "Unta", "count": 7, "color": "#F59E0B" },
+        {
+          "icon": "🐫",
+          "label": "Unta 2 Punuk",
+          "count": 6,
+          "color": "#F97316"
+        }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan darat:",
+      "pilihan": [
+        { "id": "A", "text": "20", "benar": false },
+        { "id": "B", "text": "21", "benar": false },
+        { "id": "C", "text": "22", "benar": true },
+        { "id": "D", "text": "23", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 43,
+      "title": "Piktogram Jajanan Pasar",
+      "emoji": "🍡",
+      "image": "🍡🥟🍢🍥",
+      "pertanyaan": "Jajanan apa yang paling banyak?",
+      "hint": "Cari ikon terbanyak",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍡", "label": "Dango", "count": 7, "color": "#EC4899" },
+        { "icon": "🥟", "label": "Dumpling", "count": 9, "color": "#F59E0B" },
+        { "icon": "🍢", "label": "Oden", "count": 6, "color": "#3B82F6" },
+        { "icon": "🍥", "label": "Narutomaki", "count": 8, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan jajanan pasar:",
+      "pilihan": [
+        { "id": "A", "text": "Dango", "benar": false },
+        { "id": "B", "text": "Dumpling", "benar": true },
+        { "id": "C", "text": "Oden", "benar": false },
+        { "id": "D", "text": "Narutomaki", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 44,
+      "title": "Piktogram Benda Elektronik",
+      "emoji": "📱",
+      "image": "📱💻📺🎧",
+      "pertanyaan": "Berapa selisih HP dan TV?",
+      "hint": "Kurangi TV dari HP",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "📱", "label": "HP", "count": 12, "color": "#3B82F6" },
+        { "icon": "💻", "label": "Laptop", "count": 8, "color": "#6B7280" },
+        { "icon": "📺", "label": "TV", "count": 7, "color": "#EF4444" },
+        { "icon": "🎧", "label": "Headset", "count": 9, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan benda elektronik:",
+      "pilihan": [
+        { "id": "A", "text": "4", "benar": false },
+        { "id": "B", "text": "5", "benar": true },
+        { "id": "C", "text": "6", "benar": false },
+        { "id": "D", "text": "7", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 45,
+      "title": "Piktogram Hewan Air",
+      "emoji": "🐬",
+      "image": "🐬🐋🦑🐠",
+      "pertanyaan": "Hewan air apa yang dipilih 6 siswa?",
+      "hint": "Cari baris dengan 6 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        {
+          "icon": "🐬",
+          "label": "Lumba-lumba",
+          "count": 9,
+          "color": "#06B6D4"
+        },
+        { "icon": "🐋", "label": "Paus", "count": 6, "color": "#3B82F6" },
+        { "icon": "🦑", "label": "Cumi", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🐠", "label": "Ikan", "count": 8, "color": "#F59E0B" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan air:",
+      "pilihan": [
+        { "id": "A", "text": "Lumba-lumba", "benar": false },
+        { "id": "B", "text": "Paus", "benar": true },
+        { "id": "C", "text": "Cumi", "benar": false },
+        { "id": "D", "text": "Ikan", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 46,
+      "title": "Piktogram Kue Tradisional",
+      "emoji": "🍪",
+      "image": "🍪🍩🍰🧁",
+      "pertanyaan": "Berapa total kue?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🍪", "label": "Biskuit", "count": 10, "color": "#F59E0B" },
+        { "icon": "🍩", "label": "Donat", "count": 8, "color": "#EC4899" },
+        { "icon": "🍰", "label": "Kue", "count": 7, "color": "#EF4444" },
+        { "icon": "🧁", "label": "Cupcake", "count": 9, "color": "#3B82F6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan kue tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "32", "benar": false },
+        { "id": "B", "text": "33", "benar": false },
+        { "id": "C", "text": "34", "benar": true },
+        { "id": "D", "text": "35", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 47,
+      "title": "Piktogram Alat Olahraga",
+      "emoji": "🏓",
+      "image": "🏓🎾🏸🏒",
+      "pertanyaan": "Alat olahraga apa yang paling sedikit?",
+      "hint": "Cari ikon paling sedikit",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🏓", "label": "Tenis Meja", "count": 8, "color": "#10B981" },
+        { "icon": "🎾", "label": "Tenis", "count": 7, "color": "#F59E0B" },
+        {
+          "icon": "🏸",
+          "label": "Bulu Tangkis",
+          "count": 9,
+          "color": "#3B82F6"
+        },
+        { "icon": "🏒", "label": "Hoki", "count": 6, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat olahraga:",
+      "pilihan": [
+        { "id": "A", "text": "Tenis Meja", "benar": false },
+        { "id": "B", "text": "Tenis", "benar": false },
+        { "id": "C", "text": "Bulu Tangkis", "benar": false },
+        { "id": "D", "text": "Hoki", "benar": true }
+      ],
+      "jawaban": "D"
+    },
+    {
+      "id": 48,
+      "title": "Piktogram Hewan Reptil",
+      "emoji": "🐍",
+      "image": "🐍🦎🐢🐊",
+      "pertanyaan": "Berapa selisih ular dan kura-kura?",
+      "hint": "Kurangi kura-kura dari ular",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🐍", "label": "Ular", "count": 7, "color": "#10B981" },
+        { "icon": "🦎", "label": "Kadal", "count": 5, "color": "#8B5CF6" },
+        { "icon": "🐢", "label": "Kura-kura", "count": 4, "color": "#F59E0B" },
+        { "icon": "🐊", "label": "Buaya", "count": 6, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan hewan reptil:",
+      "pilihan": [
+        { "id": "A", "text": "2", "benar": false },
+        { "id": "B", "text": "3", "benar": true },
+        { "id": "C", "text": "4", "benar": false },
+        { "id": "D", "text": "5", "benar": false }
+      ],
+      "jawaban": "B"
+    },
+    {
+      "id": 49,
+      "title": "Piktogram Senjata Tradisional",
+      "emoji": "🗡️",
+      "image": "🗡️🏹🔫🛡️",
+      "pertanyaan": "Berapa total senjata tradisional?",
+      "hint": "Jumlahkan semua ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🗡️", "label": "Pedang", "count": 6, "color": "#6B7280" },
+        { "icon": "🏹", "label": "Panah", "count": 5, "color": "#F59E0B" },
+        { "icon": "🔫", "label": "Pistol", "count": 8, "color": "#3B82F6" },
+        { "icon": "🛡️", "label": "Perisai", "count": 7, "color": "#EF4444" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan senjata tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "24", "benar": false },
+        { "id": "B", "text": "25", "benar": false },
+        { "id": "C", "text": "26", "benar": true },
+        { "id": "D", "text": "27", "benar": false }
+      ],
+      "jawaban": "C"
+    },
+    {
+      "id": 50,
+      "title": "Piktogram Alat Musik Tradisional",
+      "emoji": "🥁",
+      "image": "🥁🪕🎵🎶",
+      "pertanyaan": "Alat musik apa yang dipilih 9 siswa?",
+      "hint": "Cari baris dengan 9 ikon",
+      "tipe": "piktogram_sederhana",
+      "pictoData": [
+        { "icon": "🥁", "label": "Gendang", "count": 9, "color": "#F59E0B" },
+        { "icon": "🪕", "label": "Banjo", "count": 7, "color": "#8B5CF6" },
+        { "icon": "🎵", "label": "Not Balok", "count": 6, "color": "#EC4899" },
+        { "icon": "🎶", "label": "Not Musik", "count": 8, "color": "#3B82F6" }
+      ],
+      "pertanyaanDetail": "Piktogram menunjukkan alat musik tradisional:",
+      "pilihan": [
+        { "id": "A", "text": "Gendang", "benar": true },
+        { "id": "B", "text": "Banjo", "benar": false },
+        { "id": "C", "text": "Not Balok", "benar": false },
+        { "id": "D", "text": "Not Musik", "benar": false }
+      ],
+      "jawaban": "A"
+    }
+  ]
+}
